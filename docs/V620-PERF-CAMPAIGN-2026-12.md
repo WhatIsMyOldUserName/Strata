@@ -51,4 +51,4 @@ v620 (0.2.31 power daily = rollback; its README carries the old-era recipe/ancho
 then this fork retires to a config file.
 
 Flip/rollback commands, full arm tables, and the new-chat bootstrap live in the hermes-side
-record: research/basalt-v620/HANDOFF-2026-12-20-completed.md (kept separate from this repo).
+record: repos/strata-info/campaign-2026-12/HANDOFF-2026-12-20-completed.md (kept separate from this repo).
